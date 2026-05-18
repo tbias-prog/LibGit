@@ -1,0 +1,10 @@
+{
+  "name": "LibGate-QR",
+  "description": "Real-time AI-powered library access logging and occupancy analytics system.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
